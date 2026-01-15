@@ -1,0 +1,107 @@
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Aug 25, 2008     14:04:48                                              Page 1
+ ------------------------------------------------------------------------------
+  ALL INFORMATION PRESENTED IS FOR REVIEW, APPROVAL
+  INTERPRETATION AND APPLICATION BY A REGISTERED ENGINEER ONLY
+  SKM DISCLAIMS ANY RESPONSIBILITY AND LIABILITY RESULTING
+  FROM THE USE AND INTERPRETATION OF THIS SOFTWARE.
+  ------------------------------------------------------------------------------
+  SKM POWER*TOOLS FOR WINDOWS 
+  INPUT DATA REPORT 
+  COPYRIGHT SKM SYSTEMS ANALYSIS, INC. 1995-2008
+ ------------------------------------------------------------------------------
+  ALL PU VALUES ARE EXPRESSED ON A 100 MVA BASE.
+
+  Aug 25, 2008     14:04:48                                              Page 2
+ 
+ 
+ 
+
+                                           FEEDER  INPUT  DATA   
+ ===============================================================================================================
+ CABLE         FEEDER FROM     FEEDER TO       QTY  VOLTS   LENGTH            FEEDER 
+ NAME          NAME            NAME            /PH  L-L                   SIZE       TYPE 
+ ===============================================================================================================
+ Cable_Gen     Gen1            (1) GenBus       2    480  100.0  FEET     400     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THHN
+               +/-  Impedance: 0.0342 + J  0.0327  Ohms/1000 ft      0.7422 + J  0.7096  PU
+               Z0   Impedance: 0.0543 + J  0.0832  Ohms/1000 ft        1.18 + J    1.81  PU
+
+ Cable_Pri     (1) GenBus      BT-XT1           2    480   10.0  FEET     400     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THHN
+               +/-  Impedance: 0.0342 + J  0.0327  Ohms/1000 ft      0.0742 + J  0.0710  PU
+               Z0   Impedance: 0.0543 + J  0.0832  Ohms/1000 ft      0.1178 + J  0.1806  PU
+
+ Cable_Sec     BT-XT2          (2) BT FU        2    600   30.0  FEET     500     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THHN
+               +/-  Impedance: 0.0276 + J  0.0311  Ohms/1000 ft      0.1150 + J  0.1296  PU
+               Z0   Impedance: 0.0438 + J  0.0833  Ohms/1000 ft      0.1825 + J  0.3471  PU
+
+
+  Aug 25, 2008     14:04:48                                              Page 3
+ 
+ 
+ 
+
+                            TRANSFORMER  INPUT  DATA
+ =============================================================================================
+ TRANSFORMER    PRIMARY RECORD      VOLTS   * SECONDARY RECORD    VOLTS   FULL-LOAD    NOMINAL
+ NAME           NO NAME             L-L       NO NAME             L-L     KVA          KVA   
+ =============================================================================================
+ BT-XT          BT-XT1         D   480.00   BT-XT2         D     600.00  500.00       500.00
+                Pos. Seq. Z%:     1.18 + J   5.88    (Zpu   2.35 + j  11.77 )    Shell Type
+                Zero Seq. Z%:    9999. + J  9999.    (Pri  Open, Sec  Open) 
+                Taps  Pri. 0.000 %  Sec. 0.000 %  Phase Shift (Pri. Leading Sec.):  0.000 Deg.
+
+
+  Aug 25, 2008     14:04:48                                              Page 4
+ 
+ 
+ 
+
+                        GENERATION  CONTRIBUTION  DATA
+ =====================================================================================
+ BUS            CONTRIBUTION    VOLTAGE         
+ NAME           NAME               L-L     MVA      X"d    X/R
+ =====================================================================================
+ Gen1           GEN-1            480.00  0.625   0.1501    18.50
+                   Neutral impedance 999999. + J 0.00000 Ohms 
+                   Pos  Sequence Impedance (100 MVA Base)   1.30 + J   24.02 PU 
+                   Neg  Sequence Impedance (100 MVA Base)   1.30 + J   24.02 PU 
+                   Zero Sequence Impedance (100 MVA Base)1302082 + J    6.93 PU 
+
+
+  Aug 25, 2008     14:04:48                                              Page 5
+ 
+ 
+ 
+
+                             MOTOR  CONTRIBUTION  DATA  
+ =====================================================================================
+ BUS            CONTRIBUTION      VOLTAGE    BASE                           Motor    
+ NAME           NAME                L-L      kVA         X"d    X/R         Number   
+ =====================================================================================

@@ -1,0 +1,104 @@
+################################################################################
+###
+### Database validation report
+### Project: C:\PTW32\projects\SKM_Class_102_Projects\AF_EX_1
+### Report for scenario 'Base Project' created: Fri Dec 02 08:12:05 2016
+###
+################################################################################
+
+
+-- Component((2) BT FU     ) Id: 14    Type: BUS                      ------
+ODSetElecConnect1[1  ]   connects to (Cable_Sec     )
+ODSetElecConnect1[0  ]   connects to (Critcal Load  )
+ODSetPhyConnect1[1  ]    connects to (Cable_Sec     )
+ODSetPhyConnect1[0  ]    connects to (BT FUSES      )
+ODSetBusLoad[0  ]        connects to (Critcal Load  )
+
+-- Component(BT FUSES      ) Id: 13    Type: PROTECTION               ------
+  ODPhyConnect1            connects to ((2) BT FU     )
+ ODPhyConnect2            connects to (Critcal Load  )
+
+-- Component(BT-XT2        ) Id: 12    Type: BUS                      ------
+ODSetElecConnect1[1  ]   connects to (BT-XT         )
+ODSetElecConnect1[0  ]   connects to (Cable_Sec     )
+ODSetPhyConnect1[1  ]    connects to (BT-XT         )
+ODSetPhyConnect1[0  ]    connects to (Cable_Sec     )
+
+-- Component(Cable_Sec     ) Id: 11    Type: CABLE                    ------
+  ODPhyConnect1            connects to (BT-XT2        )
+ ODPhyConnect2            connects to ((2) BT FU     )
+ ODPhyConnect3            connects to (--------------)
+ ODBus1                   connects to (BT-XT2        )
+ ODBus2                   connects to ((2) BT FU     )
+ ODBus3                   connects to (--------------)
+
+-- Component(Critcal Load  ) Id: 10    Type: LOAD                     ------
+  ODPhyConnect1            connects to (BT FUSES      )
+  ODBus1                   connects to ((2) BT FU     )
+  ODSchedule               connects to (--------------)
+
+-- Component(BT-XT1        ) Id: 9     Type: BUS                      ------
+ODSetElecConnect1[1  ]   connects to (Cable_Pri     )
+ODSetElecConnect1[0  ]   connects to (BT-XT         )
+ODSetPhyConnect1[1  ]    connects to (Cable_Pri     )
+ODSetPhyConnect1[0  ]    connects to (BT-XT         )
+
+-- Component(BT-XT         ) Id: 8     Type: 2 WINDING TRANSFORMER    ------
+  ODPhyConnect1            connects to (BT-XT1        )
+ ODPhyConnect2            connects to (BT-XT2        )
+ ODPhyConnect3            connects to (--------------)
+ ODBus1                   connects to (BT-XT1        )
+ ODBus2                   connects to (BT-XT2        )
+ ODBus3                   connects to (--------------)
+
+-- Component(Cable_Pri     ) Id: 7     Type: CABLE                    ------
+  ODPhyConnect1            connects to (CB-CL         )
+  ODPhyConnect2            connects to (BT-XT1        )
+  ODPhyConnect3            connects to (--------------)
+  ODBus1                   connects to ((1) GenBus    )
+  ODBus2                   connects to (BT-XT1        )
+  ODBus3                   connects to (--------------)
+
+-- Component(CB-CL         ) Id: 6     Type: PROTECTION               ------
+  ODPhyConnect1            connects to ((1) GenBus    )
+  ODPhyConnect2            connects to (Cable_Pri     )
+
+-- Component(Gen1          ) Id: 5     Type: BUS                      ------
+  ODSetElecConnect1[1  ]   connects to (GEN-1         )
+  ODSetElecConnect1[0  ]   connects to (Cable_Gen     )
+  ODSetPhyConnect1[1  ]    connects to (GEN-1         )
+  ODSetPhyConnect1[0  ]    connects to (Cable_Gen     )
+  ODSetBusSource[0  ]      connects to (GEN-1         )
+
+-- Component(Cable_Gen     ) Id: 4     Type: CABLE                    ------
+  ODPhyConnect1            connects to (Gen1          )
+  ODPhyConnect2            connects to (CB-G1         )
+  ODPhyConnect3            connects to (--------------)
+  ODBus1                   connects to (Gen1          )
+  ODBus2                   connects to ((1) GenBus    )
+  ODBus3                   connects to (--------------)
+
+-- Component(CB-G1         ) Id: 3     Type: PROTECTION               ------
+  ODPhyConnect1            connects to (Cable_Gen     )
+  ODPhyConnect2            connects to ((1) GenBus    )
+
+-- Component(GEN-1         ) Id: 2     Type: SYNCHRONOUS GENERATOR    ------
+  ODPhyConnect1            connects to (Gen1          )
+
+-- Component((1) GenBus    ) Id: 1     Type: BUS                      ------
+ODSetElecConnect1[1  ]   connects to (Cable_Pri     )
+ODSetElecConnect1[0  ]   connects to (Cable_Gen     )
+ODSetPhyConnect1[1  ]    connects to (CB-CL         )
+ODSetPhyConnect1[0  ]    connects to (CB-G1         )
+
+-- Check next generated id for validity.
+ 
+-- Map protective devices to new libraries due to naming convention changes.
+
+#######################################################
+###
+### Report finished: Fri Dec 02 08:12:05 2016
+###
+### found 0 errors
+###
+#######################################################

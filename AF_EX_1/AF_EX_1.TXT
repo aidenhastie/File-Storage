@@ -1,0 +1,53 @@
+Merge From: C:\PTW32\Projects\SKM_Class_102_Projects\AF_EX_1 - Copy\AF_EX_1.prj
+
+
+************************** UDF TABLE**************************
+
+
+************************** DEVICES **************************
+Unique name (1) GenBus
+Unique name GEN-1
+Unique name CB-G1
+Unique name Cable_Gen
+Unique name Gen1
+Unique name CB-CL
+Unique name Cable_Pri
+Unique name BT-XT
+Unique name BT-XT1
+Unique name Critcal Load
+Unique name Cable_Sec
+Unique name BT-XT2
+Unique name BT FUSES
+Unique name (2) BT FU
+
+Components Merged:     14
+Duplicate Components : 0
+
+
+************************** SCHEDULE CONNECTIONS **************************
+
+
+************************** SCHEDULE CONNECTIONS **************************
+
+
+************************** TCCS **************************
+Rename Gen            to Gen           
+Rename Load           to Load          
+Rename EX1            to EX1           
+
+Total TCC:  3
+TCCs Merged: 3
+
+************************** STUDIES **************************
+
+Total Study:  0
+Studies Merged: 0
+
+************************** ONELINE **************************
+Oneline EX1            merged
+Oneline EX1_Overall    merged
+Oneline Gen            merged
+Oneline Load           merged
+
+Total OneLine:  4
+OneLines Merged: 4
