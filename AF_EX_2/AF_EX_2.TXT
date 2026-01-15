@@ -1,0 +1,49 @@
+Merge From: C:\PTW32\Projects\SAVE\_New_Arc_Flash_EX\AF_EX_2\AF_EX_2.prj
+
+
+************************** UDF TABLE**************************
+
+
+************************** DEVICES **************************
+Unique name GenBus
+Unique name GEN-1
+Unique name CB-G1
+Unique name Cable_Gen
+Unique name Gen1
+Unique name CB-MTR
+Unique name Cable_MTR
+Unique name CRITICAL MOTOR
+Unique name BUS-0001
+
+Components Merged:     9
+Duplicate Components : 0
+
+
+************************** SCHEDULE CONNECTIONS **************************
+
+
+************************** SCHEDULE CONNECTIONS **************************
+
+
+************************** TCCS **************************
+Rename MOTOR          to MOTOR         
+Rename GEN            to GEN           
+Rename EX2            to EX2           
+
+Total TCC:  3
+TCCs Merged: 3
+
+************************** STUDIES **************************
+
+Total Study:  0
+Studies Merged: 0
+
+************************** ONELINE **************************
+Oneline 1Line001       merged
+Oneline EX2            merged
+Oneline EX2_Overall    merged
+Oneline GEN            merged
+Oneline MOTOR          merged
+
+Total OneLine:  5
+OneLines Merged: 5

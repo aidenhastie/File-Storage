@@ -1,0 +1,136 @@
+
+
+
+
+
+
+                                                                                 
+                                                                                 
+                                                                                 
+
+ Jun 11, 2007     13:38:38
+
+
+ ------------------------------------------------------------------------------
+ ALL INFORMATION PRESENTED IS FOR REVIEW, APPROVAL, INTERPRETATION 
+ AND APPLICATION BY A REGISTERED ENGINEER ONLY
+ SKM DISCLAIMS ANY RESPONSIBILITY AND LIABILITY RESULTING
+ FROM THE USE AND INTERPRETATION OF THIS SOFTWARE.
+ ------------------------------------------------------------------------------
+ SKM POWER*TOOLS FOR WINDOWS
+ DEMAND LOAD ANALYSIS REPORT 
+ COPYRIGHT SKM SYSTEMS ANALYSIS, INC. 1995-2007
+ ------------------------------------------------------------------------------
+
+          *** SOLUTION COMMENTS ***
+          =========================
+
+     LOAD ANALYSIS INCLUDES ALL LOADS.
+Jun 11, 2007     13:38:38                                                     PAGE 2
+                                                                                 
+                                                                                 
+                                                                                 
+
+
+                                 LOAD SUMMARY
+ ******************************************************************************
+
+ LOAD SCHEDULE FOR  BUS-0001                            480. VOLTS LINE TO LINE
+ SOURCE OF PWR      GenBus        
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ LARGEST KVA MTR    294.5    354.2     294.5    354.2     368.1    442.7  80.00 LAG  
+ BRANCH LOADS
+ ===================================================================================
+      TOTALS        294.5    354.2     294.5    354.2     368.1    442.7  80.00 LAG  
+
+ 
+ LOAD SCHEDULE FOR  Gen1                                480. VOLTS LINE TO LINE
+ SOURCE OF PWR      SOURCE BUS    
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ BRANCH LOADS
+  GenBus            294.5    354.2     294.5    354.2     368.1    442.7  80.00 LAG  
+ ===================================================================================
+      TOTALS        294.5    354.2     294.5    354.2     368.1    442.7  80.00 LAG  
+
+ 
+ LOAD SCHEDULE FOR  GenBus                              480. VOLTS LINE TO LINE
+ SOURCE OF PWR      Gen1          
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ BRANCH LOADS
+  BUS-0001          294.5    354.2     294.5    354.2     368.1    442.7  80.00 LAG  
+ ===================================================================================
+      TOTALS        294.5    354.2     294.5    354.2     368.1    442.7  80.00 LAG  
+
+ Jun 11, 2007     13:38:38                                                     PAGE 3
+                                                                                 
+                                                                                 
+                                                                                 
+
+                        TOTAL SOURCE LOAD SUMMARY
+ ******************************************************************************
+ ==============================================================================
+ LOAD DESCRIPTION   UNITS    CONNECTED    DEMAND     DESIGN       POWER FACTOR 
+ TYPE                          LOAD        LOAD       LOAD           %
+ ==============================================================================
+ LARGEST KVA MTR     KW          235.6      235.6      294.5
+                     KVAR        176.7      176.7      220.9
+                     KVA         294.5      294.5      368.1      80.00 LAGGING
+
+ ------------------------------------------------------------------------------
+ TOTAL LOADS         KW          235.6      235.6      294.5
+                     KVAR        176.7      176.7      220.9
+                     KVA         294.5      294.5      368.1
+                     % PF         80.0       80.0       80.0
+                               LAGGING    LAGGING    LAGGING
+
+Jun 11, 2007     13:38:38                                                     PAGE 4
+                                                                                 
+                                                                                 
+                                                                                 
+
+
+
+
+ LOAD DEMAND TABLE
+ ==============================================================================
+ LOAD DESCRIPTION  LOAD   FIRST DEMAND SECOND DEMAND THIRD DEMAND        DESIGN
+                   TYPE     KVA   %       KVA   %      KVA   %            FACT
+ ==============================================================================
+ GEN                 K      100 100       ALL  50       ALL 100            1.00
+ LTS                 K      ALL 100       ALL 100       ALL 100            1.25
+ REC                 Z       10 100       ALL  50       ALL 100            1.00
+ OFF EQ              K      ALL 100       ALL 100       ALL 100            1.00
+ HEAT                Z      ALL 100       ALL 100       ALL 100            1.25
+ CAP                 Z      ALL 100       ALL 100       ALL 100            1.35
+ SPARE               K      ALL 100       ALL 100       ALL 100            1.00
+ GENERAL LOADS       K      100 100       ALL  50       ALL 100            1.00
+ LIGHTING            K      ALL 100       ALL 100       ALL 100            1.25
+ RECEPTACLES         Z       10 100       ALL  50       ALL 100            1.00
+ OFFICE EQUIPMENT    K      ALL 100       ALL 100       ALL 100            1.00
+ HEATING             Z      ALL 100       ALL 100       ALL 100            1.25
+ CAPACITORS          Z      ALL 100       ALL 100       ALL 100            1.35
+ Receptacle          K       10 100       ALL  50       ALL 100            1.25
+ SPARE               K      ALL 100       ALL 100       ALL 100            1.00
+ SPARE               K      ALL 100       ALL 100       ALL 100            1.00
+ SPARE               K      ALL 100       ALL 100       ALL 100            1.00
+ SPARE               K      ALL 100       ALL 100       ALL 100            1.00
+ SPARE               K      ALL 100       ALL 100       ALL 100            1.00
+ SPARE               K      ALL 100       ALL 100       ALL 100            1.00
+
+
+ NOTES:
+     1) LARGEST MOTOR CIRCUIT IDENTIFIED AND USED TO CALCULATE DESIGN LOAD BASED ON NEC ART 430.
+     2) MULTI-LEVEL DEMAND AND DESIGN FACTORS APPLIED AT EACH LOAD BUS.
+     3) LOAD TOTALS CALCULATED USING COMPLEX ADDITION BASED ON POWER FACTOR.

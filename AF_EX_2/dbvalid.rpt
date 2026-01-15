@@ -1,0 +1,72 @@
+################################################################################
+###
+### Database validation report
+### Project: C:\PTW32\projects\SKM_Class_102_Projects\AF_EX_2
+### Report for scenario 'Base Project' created: Fri Dec 02 08:12:24 2016
+###
+################################################################################
+
+
+-- Component(BUS-0001      ) Id: 9     Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (CRITICAL MOTOR)
+ ODSetElecConnect1[0  ]   connects to (Cable_MTR     )
+ ODSetPhyConnect1[1  ]    connects to (CRITICAL MOTOR)
+ ODSetPhyConnect1[0  ]    connects to (Cable_MTR     )
+ ODSetBusLoad[0  ]        connects to (CRITICAL MOTOR)
+
+-- Component(CRITICAL MOTOR) Id: 8     Type: INDUCTION MOTOR          ------
+  ODPhyConnect1            connects to (BUS-0001      )
+  ODBus1                   connects to (BUS-0001      )
+  ODSchedule               connects to (--------------)
+
+-- Component(Cable_MTR     ) Id: 7     Type: CABLE                    ------
+  ODPhyConnect1            connects to (CB-MTR        )
+  ODPhyConnect2            connects to (BUS-0001      )
+ ODPhyConnect3            connects to (--------------)
+ ODBus1                   connects to (GenBus        )
+ ODBus2                   connects to (BUS-0001      )
+ ODBus3                   connects to (--------------)
+
+-- Component(CB-MTR        ) Id: 6     Type: PROTECTION               ------
+  ODPhyConnect1            connects to (GenBus        )
+  ODPhyConnect2            connects to (Cable_MTR     )
+
+-- Component(Gen1          ) Id: 5     Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (Cable_Gen     )
+ ODSetElecConnect1[0  ]   connects to (GEN-1         )
+ ODSetPhyConnect1[1  ]    connects to (Cable_Gen     )
+ ODSetPhyConnect1[0  ]    connects to (GEN-1         )
+ ODSetBusSource[0  ]      connects to (GEN-1         )
+
+-- Component(Cable_Gen     ) Id: 4     Type: CABLE                    ------
+  ODPhyConnect1            connects to (Gen1          )
+  ODPhyConnect2            connects to (CB-G1         )
+  ODPhyConnect3            connects to (--------------)
+  ODBus1                   connects to (Gen1          )
+  ODBus2                   connects to (GenBus        )
+  ODBus3                   connects to (--------------)
+
+-- Component(CB-G1         ) Id: 3     Type: PROTECTION               ------
+  ODPhyConnect1            connects to (Cable_Gen     )
+  ODPhyConnect2            connects to (GenBus        )
+
+-- Component(GEN-1         ) Id: 2     Type: SYNCHRONOUS GENERATOR    ------
+ ODPhyConnect1            connects to (Gen1          )
+
+-- Component(GenBus        ) Id: 1     Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (Cable_MTR     )
+ ODSetElecConnect1[0  ]   connects to (Cable_Gen     )
+ ODSetPhyConnect1[1  ]    connects to (CB-MTR        )
+ ODSetPhyConnect1[0  ]    connects to (CB-G1         )
+
+-- Check next generated id for validity.
+ 
+-- Map protective devices to new libraries due to naming convention changes.
+
+#######################################################
+###
+### Report finished: Fri Dec 02 08:12:24 2016
+###
+### found 0 errors
+###
+#######################################################

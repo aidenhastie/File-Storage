@@ -1,0 +1,66 @@
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Jun 11, 2007     13:38:38                                              Page 1
+ ------------------------------------------------------------------------------
+  ALL INFORMATION PRESENTED IS FOR REVIEW, APPROVAL
+  INTERPRETATION AND APPLICATION BY A REGISTERED ENGINEER ONLY
+  SKM DISCLAIMS ANY RESPONSIBILITY AND LIABILITY RESULTING
+  FROM THE USE AND INTERPRETATION OF THIS SOFTWARE.
+  ------------------------------------------------------------------------------
+  SKM POWER*TOOLS FOR WINDOWS 
+  INPUT DATA REPORT 
+  COPYRIGHT SKM SYSTEMS ANALYSIS, INC. 1995-2007
+ ------------------------------------------------------------------------------
+  ALL PU VALUES ARE EXPRESSED ON A 100 MVA BASE.
+
+  Jun 11, 2007     13:38:38                                              Page 2
+ 
+ 
+ 
+
+                                           FEEDER  INPUT  DATA   
+ ===============================================================================================================
+ CABLE         FEEDER FROM     FEEDER TO       QTY  VOLTS   LENGTH            FEEDER 
+ NAME          NAME            NAME            /PH  L-L                   SIZE       TYPE 
+ ===============================================================================================================
+ Cable_Gen     Gen1            GenBus           2    480  100.0  FEET     500     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THHN
+               +/-  Impedance: 0.0276 + J  0.0311  Ohms/1000 ft      0.5990 + J  0.6749  PU
+               Z0   Impedance: 0.0438 + J  0.0833  Ohms/1000 ft      0.9505 + J    1.81  PU
+
+ Cable_MTR     GenBus          BUS-0001         2    480   30.0  FEET     500     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THHN
+               +/-  Impedance: 0.0276 + J  0.0311  Ohms/1000 ft      0.1797 + J  0.2025  PU
+               Z0   Impedance: 0.0438 + J  0.0833  Ohms/1000 ft      0.2852 + J  0.5423  PU
+
+
+  Jun 11, 2007     13:38:38                                              Page 3
+ 
+ 
+ 
+
+                             GENERATION  DATA
+ ------------------------------------------------------------------------------
+ BUS NAME       GENERATION                VOLT    SIZE   InitKW  MaxKVAR   TYPE
+ ------------------------------------------------------------------------------
+ Gen1           GEN-1                  1 pu 1250.00 kVA 0.00000 0.00000      SB 
+
+
+  Jun 11, 2007     13:38:38                                              Page 4
+ 
+ 
+ 
+
+
+                                MOTOR  LOAD  DATA
+ ------------------------------------------------------------------------------
+ BUS  NAME         LOAD NAME       VOLT    SIZE     #    TYPE  EFF      PF  
+ ------------------------------------------------------------------------------
+ BUS-0001          CRITICAL MOTOR    460    300.0*  1 HP  KVA 0.95  0.80 LAG
